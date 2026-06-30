@@ -1,0 +1,49 @@
+body {
+	font:
+		14px system-ui,
+		sans-serif;
+	margin: 24px;
+}
+
+main {
+	max-width: 760px;
+}
+
+.row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin: 16px 0;
+}
+
+#card,
+#target,
+#dead-zone {
+	border: 1px solid #999;
+	box-sizing: border-box;
+	min-height: 88px;
+	padding: 24px;
+	width: 288px;
+}
+
+#card {
+	background: #eef;
+	cursor: grab;
+}
+
+#target {
+	background: #efe;
+}
+
+#dead-zone {
+	background: #eee;
+}
+
+pre {
+	background: #111;
+	color: #eee;
+	min-height: 240px;
+	overflow: auto;
+	padding: 12px;
+	white-space: pre-wrap;
+}

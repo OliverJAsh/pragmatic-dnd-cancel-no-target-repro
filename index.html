@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Pragmatic DnD cancel/no-target repro</title>
+	</head>
+	<body>
+		<main>
+			<h1>Pragmatic DnD cancel/no-target repro</h1>
+			<p>
+				Drag the card. During <code>onDragStart</code>, this page removes the source element from
+				the DOM. Drop on the green target to see an immediate <code>onDrop</code>. Press Escape or
+				drop on the gray dead zone, then move the pointer to see the delayed fallback finish.
+			</p>
+			<button id="reset" type="button">Reset card</button>
+			<div class="row">
+				<div id="source"></div>
+				<div id="target">Managed drop target</div>
+				<div id="dead-zone">Dead zone: no Pragmatic DnD drop target</div>
+			</div>
+			<pre id="log" aria-live="polite" tabindex="0"></pre>
+		</main>
+		<script type="module" src="/src/main.ts"></script>
+	</body>
+</html>
